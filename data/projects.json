@@ -6,8 +6,8 @@
         "demo" : "",
         "repository" : "https://github.com/tranqnhan/ENVIRONMENT-MONITOR-ESP32",
         "images" : [
-            "em_device/circuit.png",
-            "em_device/monitor.jpg"
+            "em_device/circuit.webp",
+            "em_device/monitor.webp"
         ]
     },        
     {
@@ -17,7 +17,7 @@
         "demo" : "",
         "repository" : "https://github.com/tranqnhan/ENVIRONMENT-MONITOR-ANDROID",
         "images" : [
-            "em_app/analytics.jpg"
+            "em_app/analytics.webp"
         ]
     },
     {
