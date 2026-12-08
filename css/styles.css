@@ -42,6 +42,13 @@ body::before {
     pointer-events: none;
 }
 
+@media (prefers-reduced-motion: reduce) {
+    body::before {
+        animation: none;
+    }
+}
+
+
 
 header {
     color: var(--color-white);
