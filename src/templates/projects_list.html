@@ -1,0 +1,5 @@
+<div id="projectsList">
+    {% for project in projects %}
+    <a href="#project_{{ project.name }}">{{project.name}}</a>
+    {% endfor %}
+</div>

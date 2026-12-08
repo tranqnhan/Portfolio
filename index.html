@@ -5,7 +5,7 @@
   <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
   <title>Nhan Tran | Portfolio</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="src/css/styles.css?v=4"> 
+  <link rel="stylesheet" href="css/styles.css"> 
 
 </head>
 
@@ -17,6 +17,19 @@
     <a href="https://github.com/tranqnhan/"><b>GitHub</b></a>
     <a href="#contacts"><b>Contact</b></a>
   </nav>
+  <div id="projectsList">
+    
+    <a href="#project_Environment Monitor Device">Environment Monitor Device</a>
+    
+    <a href="#project_Environment Monitor Android App">Environment Monitor Android App</a>
+    
+    <a href="#project_Environment Monitor Server">Environment Monitor Server</a>
+    
+    <a href="#project_Procedural Generation Tile Constraints">Procedural Generation Tile Constraints</a>
+    
+    <a href="#project_Quadtree A*">Quadtree A*</a>
+    
+</div>
 </header>
 
 <div class="mainContent">
@@ -25,18 +38,55 @@
     <div id="projects">
     
 
-    <div class="project" style="--index: 0">
+    <div id="project_Environment Monitor Device" class="project" style="--index: 0">
         
         <h3>Environment Monitor Device</h3>
     
         <div class="projectContent">
             <p>Environment monitoring of carbon dioxide, temperature, and humidity in room and record trends in environment.</p>
-            
-            <div style="display:flex; flex-direction: row; gap: 20px;">
+
+            <div class="imageReel">
+                
+                <button class="thumbbtn" command="show-modal" commandfor="photo_em_device/circuit.png">
+                    <img 
+                        class="thumbnail"
+                        src="assets/em_device/circuit.png"
+                        alt="em_device/circuit.png"
+                    >
+                </button>
+
+                <dialog id="photo_em_device/circuit.png" closedby="any">                    
+                    <img 
+                        src="assets/em_device/circuit.png"
+                        alt="em_device/circuit.png"
+                    >
+                </dialog>
+
+                
+                <button class="thumbbtn" command="show-modal" commandfor="photo_em_device/monitor.jpg">
+                    <img 
+                        class="thumbnail"
+                        src="assets/em_device/monitor.jpg"
+                        alt="em_device/monitor.jpg"
+                    >
+                </button>
+
+                <dialog id="photo_em_device/monitor.jpg" closedby="any">                    
+                    <img 
+                        src="assets/em_device/monitor.jpg"
+                        alt="em_device/monitor.jpg"
+                    >
+                </dialog>
+
+                
+
+            </div>
+
+            <div class="actionReel">
                 
                 
                 
-                    <a href=https://github.com/tranqnhan/ENVIRONMENT-MONITOR-ESP32>Repo</a>
+                    <a href=https://github.com/tranqnhan/ENVIRONMENT-MONITOR-ESP32 data-text="Repository" >Repository</a>
                 
             </div>
            
@@ -58,18 +108,39 @@
 
     
 
-    <div class="project" style="--index: 1">
+    <div id="project_Environment Monitor Android App" class="project" style="--index: 1">
         
         <h3>Environment Monitor Android App</h3>
     
         <div class="projectContent">
             <p>An android app that provision data to environment monitor device and display environment data.</p>
-            
-            <div style="display:flex; flex-direction: row; gap: 20px;">
+
+            <div class="imageReel">
+                
+                <button class="thumbbtn" command="show-modal" commandfor="photo_em_app/analytics.jpg">
+                    <img 
+                        class="thumbnail"
+                        src="assets/em_app/analytics.jpg"
+                        alt="em_app/analytics.jpg"
+                    >
+                </button>
+
+                <dialog id="photo_em_app/analytics.jpg" closedby="any">                    
+                    <img 
+                        src="assets/em_app/analytics.jpg"
+                        alt="em_app/analytics.jpg"
+                    >
+                </dialog>
+
+                
+
+            </div>
+
+            <div class="actionReel">
                 
                 
                 
-                    <a href=https://github.com/tranqnhan/ENVIRONMENT-MONITOR-ANDROID>Repo</a>
+                    <a href=https://github.com/tranqnhan/ENVIRONMENT-MONITOR-ANDROID data-text="Repository" >Repository</a>
                 
             </div>
            
@@ -89,18 +160,23 @@
 
     
 
-    <div class="project" style="--index: 2">
+    <div id="project_Environment Monitor Server" class="project" style="--index: 2">
         
         <h3>Environment Monitor Server</h3>
     
         <div class="projectContent">
             <p>Self-hosted private server that collect data from environment monitor device and stores it in a PostgreSQL database. Supports multiple environment monitor devices.</p>
-            
-            <div style="display:flex; flex-direction: row; gap: 20px;">
+
+            <div class="imageReel">
+                
+
+            </div>
+
+            <div class="actionReel">
                 
                 
                 
-                    <a href=https://github.com/tranqnhan/ENVIRONMENT-MONITOR-SERVER>Repo</a>
+                    <a href=https://github.com/tranqnhan/ENVIRONMENT-MONITOR-SERVER data-text="Repository" >Repository</a>
                 
             </div>
            
@@ -120,16 +196,21 @@
 
     
 
-    <div class="project" style="--index: 3">
+    <div id="project_Procedural Generation Tile Constraints" class="project" style="--index: 3">
         
         <h3>Procedural Generation Tile Constraints</h3>
     
         <div class="projectContent">
             <p>Procedural generation implementation using constraints based on Model Synthesis by Paul Merrell and Wave Function Collapse by Maxim Gumin.</p>
-            
-            <div style="display:flex; flex-direction: row; gap: 20px;">
+
+            <div class="imageReel">
                 
-                    <a href=https://pgtc.tranhqnhan.org>Demo</a>
+
+            </div>
+
+            <div class="actionReel">
+                
+                    <a href=https://pgtc.tranhqnhan.org data-text="Demo">Demo</a>
                 
                 
                 
@@ -153,16 +234,21 @@
 
     
 
-    <div class="project" style="--index: 4">
+    <div id="project_Quadtree A*" class="project" style="--index: 4">
         
         <h3>Quadtree A*</h3>
     
         <div class="projectContent">
             <p>Finding a pathfinding solution on large grids by building quadtree, building graph, and A* search.</p>
-            
-            <div style="display:flex; flex-direction: row; gap: 20px;">
+
+            <div class="imageReel">
                 
-                    <a href=https://qtas.tranhqnhan.org>Demo</a>
+
+            </div>
+
+            <div class="actionReel">
+                
+                    <a href=https://qtas.tranhqnhan.org data-text="Demo">Demo</a>
                 
                 
                 

@@ -1,24 +1,39 @@
 :root {
   --color-black: #0f1b26;
-  --color-red: #dd5639;
+  --color-red: #b8196a;
   --color-blue: #20a5a6;
   --color-white: #f5e8d1;
 }
 
 body {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+
     font-family: Arial, sans-serif;
     margin: 0;
     line-height: 1.6;
     background: var(--color-black);
     color: var(--color-white);
     margin-bottom: 100px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+    font-weight: bold;
+    
+}
+
+@media (max-width: 700px) {
+  body {
+    flex-direction: column;
+  }
 }
 
 body::before {
     content: "";
     position: fixed;
     inset: 0;
-    background-image: url("../../assets/image1.jpg");
+    background-image: url("../assets/background.jpg");
     background-size: auto;
     background-repeat: repeat;
     animation: slide-bg 120s linear infinite;
@@ -31,16 +46,15 @@ body::before {
 header {
     color: var(--color-white);
     display: flex;
-    flex-direction: row;
-    margin: 40px;
-    padding-left: 40px;
-    padding-right: 40px;
-    padding-top: 10px;
-    padding-bottom: 10px;
+    flex-direction: column;
+    margin-top: 40px;
+    gap: 10px;
+    justify-self: center;
+    flex: 1;
 
     h1 {
         margin: 0;
-        flex: 1;
+        align-self: center;
     }
 
     nav {
@@ -53,7 +67,7 @@ header {
         border-radius: 25px;
         display: flex;
         flex-direction: row;
-        justify-content: flex-end;
+        justify-content: center;
         align-items: center;
         padding: 15px;
 
@@ -105,9 +119,38 @@ a {
 }
 
 .mainContent {
-    flex: 0 0 50%;
-    max-width: 800px;
-    margin: auto;
+    flex: 4;
+}
+
+#projectsList {
+    background: var(--color-white);
+    padding: 20px;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+
+    a {            
+        color: var(--color-blue);
+        position: relative;
+        text-decoration: none;
+    }
+
+    a::after {
+        content: "";
+        position: absolute;
+        left: 0%;
+        bottom: -5px;
+        width: 0;
+        height: 3px;
+        background: var(--color-red);
+        transition: width 0.3s ease;
+    }
+
+    a:hover::after {
+        width: 100%;
+    }
+
+
 }
 
 #projects {
@@ -154,30 +197,43 @@ a {
     padding: 20px;
     color: var(--color-black);
 
-    --sep-margin: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
     
     p {
-        margin-top: 0;
-        margin-bottom: var(--sep-margin);
+        margin: 0;
     }
 
     a {
+        position: relative;
         display: inline-block;
-        padding: 12px 24px;
+        text-decoration: none;
+        padding: 10px;
         background: var(--color-black);
         color: var(--color-white);
-        text-decoration: none;
-        margin-bottom: calc(var(--sep-margin) + 5px);
-        outline: 2px solid var(--color-white);
-        outline-offset: -5px;
-        transition: background 0.2s ease, transform 0.15s ease;
-
+        z-index: 0;
     }
 
-    a:hover {
-        background: var(--color-red);
-        transform: scale(1.05);
+    /* Text that wipes in from the left */
+    a::before {
+        content: attr(data-text);
+        position: absolute;
+        top: 10px;
+        left: 10px;          /* match the padding */
+        width: 0;
+        overflow: hidden;
+        white-space: nowrap;
+        color: var(--color-blue);   /* the new hover color */
+        transition: width 0.3s ease;
     }
+
+    a:hover::before {
+        width: calc(100% - 20px);   /* full text width (100% minus left and right padding) */
+    }
+
+
 }
 
 
@@ -206,4 +262,45 @@ a {
     to {
         background-position: -1920px 0;
     }
+}
+
+.imageReel {
+    display:flex; 
+    flex-direction: row; 
+    gap: 20px; 
+    align-items: flex-start;
+}
+
+.thumbnail {
+    height: 200px;
+}
+
+@media (max-width: 700px) {
+  .thumbnail {
+    height: 120px;
+  }
+}
+
+.thumbbtn {
+  cursor: zoom-in;  
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.thumbnail:hover {
+  outline: 4px solid var(--color-blue);
+  outline-offset: -4px;
+}
+
+.actionReel {
+    display:flex; 
+    flex-direction: row; 
+    gap: 20px;
+}
+
+dialog {
+  background: var(--color-white);
+  border: none;
+  padding: 0;
 }

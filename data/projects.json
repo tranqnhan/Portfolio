@@ -4,34 +4,44 @@
         "description" : "Environment monitoring of carbon dioxide, temperature, and humidity in room and record trends in environment.",
         "tags" : ["C","ESPIDF","ESP32","FreeRTOS","Embedded Systems"],
         "demo" : "",
-        "repository" : "https://github.com/tranqnhan/ENVIRONMENT-MONITOR-ESP32"
+        "repository" : "https://github.com/tranqnhan/ENVIRONMENT-MONITOR-ESP32",
+        "images" : [
+            "em_device/circuit.png",
+            "em_device/monitor.jpg"
+        ]
     },        
     {
         "name" : "Environment Monitor Android App",
         "description" : "An android app that provision data to environment monitor device and display environment data.",
         "tags" : ["Android","Kotlin","Retrofit","REST API"],
         "demo" : "",
-        "repository" : "https://github.com/tranqnhan/ENVIRONMENT-MONITOR-ANDROID"
+        "repository" : "https://github.com/tranqnhan/ENVIRONMENT-MONITOR-ANDROID",
+        "images" : [
+            "em_app/analytics.jpg"
+        ]
     },
     {
         "name" : "Environment Monitor Server",
         "description" : "Self-hosted private server that collect data from environment monitor device and stores it in a PostgreSQL database. Supports multiple environment monitor devices.",
         "tags" : ["Java","Spring Boot", "PostgreSQL","REST API"],
         "demo" : "",
-        "repository" : "https://github.com/tranqnhan/ENVIRONMENT-MONITOR-SERVER"
+        "repository" : "https://github.com/tranqnhan/ENVIRONMENT-MONITOR-SERVER",
+        "images" : []
     },
     {
         "name" : "Procedural Generation Tile Constraints",
         "description" : "Procedural generation implementation using constraints based on Model Synthesis by Paul Merrell and Wave Function Collapse by Maxim Gumin.",
         "tags" : ["C++","Raylib","WASM","Emscripten","Multithreading"],
         "demo" : "https://pgtc.tranhqnhan.org",
-        "repository" : ""
+        "repository" : "",
+        "images" : []
     },
     {
         "name" : "Quadtree A*",
         "description" : "Finding a pathfinding solution on large grids by building quadtree, building graph, and A* search.",
         "tags" : ["C++","Raylib","WASM","Emscripten"],
         "demo" : "https://qtas.tranhqnhan.org",
-        "repository" : ""
+        "repository" : "",
+        "images" : []
     }
 ]

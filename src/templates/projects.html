@@ -1,20 +1,41 @@
 <div id="projects">
     {% for project in projects %}
 
-    <div class="project" style="--index: {{ loop.index0 }}">
+    <div id="project_{{ project.name }}" class="project" style="--index: {{ loop.index0 }}">
         
         <h3>{{project.name}}</h3>
     
         <div class="projectContent">
             <p>{{project.description}}</p>
-            
-            <div style="display:flex; flex-direction: row; gap: 20px;">
+
+            <div class="imageReel">
+                {% for path in project.images %}
+                <button class="thumbbtn" command="show-modal" commandfor="photo_{{path}}">
+                    <img 
+                        class="thumbnail"
+                        src="assets/{{path}}"
+                        alt="{{path}}"
+                    >
+                </button>
+
+                <dialog id="photo_{{path}}" closedby="any">                    
+                    <img 
+                        src="assets/{{path}}"
+                        alt="{{path}}"
+                    >
+                </dialog>
+
+                {% endfor %}
+
+            </div>
+
+            <div class="actionReel">
                 {% if project.demo != "" %}
-                    <a href={{ project.demo }}>Demo</a>
+                    <a href={{ project.demo }} data-text="Demo">Demo</a>
                 {% endif %}
                 
                 {% if project.repository != "" %}
-                    <a href={{ project.repository }}>Repo</a>
+                    <a href={{ project.repository }} data-text="Repository" >Repository</a>
                 {% endif %}
             </div>
            

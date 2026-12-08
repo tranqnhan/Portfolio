@@ -7,7 +7,8 @@ struct Project {
     description: String,
     tags: Vec<String>,
     demo: String,
-    repository: String
+    repository: String,
+    images: Vec<String>
 }
 
 
