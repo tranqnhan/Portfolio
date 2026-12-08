@@ -8,6 +8,7 @@
         <div class="projectContent">
             <p>{{project.description}}</p>
 
+            {% if project.images.len() > 0 %}
             <div class="imageReel">
                 {% for path in project.images %}
                 <button class="thumbbtn" command="show-modal" commandfor="photo_{{path}}">
@@ -28,6 +29,7 @@
                 {% endfor %}
 
             </div>
+            {% endif %}
 
             <div class="actionReel">
                 {% if project.demo != "" %}
